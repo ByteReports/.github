@@ -292,8 +292,6 @@ Os artefatos acadêmicos e de produto estão centralizados em `ByteReports-docum
 - Relatórios de sprint do Projeto Integrador III e Projeto Integrador IV
 - Vídeo de demonstração da versão 1.0
 
-> **Observação de versão:** o painel possui uma indicação visual de build corporativa `v2.5.0`, enquanto os arquivos `VERSION` dos diretórios frontend e backend estão atualmente em `0.1.0`. Até a definição de uma única política de versionamento, considere `0.1.0` como versão dos artefatos/versionamento CI e `v2.5.0` como identificação visual da interface. Esta divergência é mantida explicitamente neste README até que seja corrigida no código.
-
 ---
 
 ## Roadmap
